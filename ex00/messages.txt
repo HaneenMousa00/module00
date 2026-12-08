@@ -1,0 +1,23 @@
+MESSAGE 1
+- Tool used: gemini AI
+- Original prompt: write me an email for my boss
+- Result: The AI gave me a professional email template with spaces to fill in the details. However, the email was too general because I did not provide enough information.
+- Improved prompt: Write an email to my manager Marek, asking for more information about how our company, Lumio, a 40-person company that makes lamps and light fittings, will move to planet Magrathea. Ask about the exact date and time of the move, and what employees need to prepare, and what costs or arrangements the company will cover.
+- Result: The AI gave me a better email with clear questions about the company move.
+- What made the difference: The second prompt gave the AI more information, so it understood better what I wanted.
+
+MESSAGE 2
+- Tool used: gemini AI
+- Original prompt: dinner idea
+- Result: the AI gave me a list of general dinner ideas divided into categories. However, the ideas were not helpful for my situation because I did not mention my family size or that we are busy packing for a move.
+- Improved prompt: Give me a dinner idea for my household of 4 people, including two children aged 9 and 6. We are currently busy packing moving boxes, so I need something very quick and easy to make with minimal cleanup.
+- Result: The AI gave me one quick 25-minute recipe (sheet-pan chicken fajitas) that is easy to make and that fits my family of four.
+- What made the difference: Telling the AI how many people are eating, my kids' ages, and that we are busy moving helped it give me a specific and useful meal idea.
+
+MESSAGE 1
+- Tool used: gemini AI
+- Original prompt: explain pensions
+- Result: The AI gave me a long, detailed financial explanation with complex terms and tables. It was way too advanced because I did not say who the explanation was for.
+- Improved prompt: Explain what a pension is in very simple words to my 9-year-old child, who is asking why their grandmother does not work anymore.
+- Result: The AI gave me a short explanation using a "piggy bank" example that a 9-year-old can easily understand.
+- What made the difference: Telling the AI that the explanation is for a 9-year-old child helped it use simple words and easy examples instead of complicated financial terms.
