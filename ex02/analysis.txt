@@ -1,0 +1,25 @@
+1. NOTICE PERIOD IN THE LEASE
+3 months (Article 6.1 of the tenancy agreement). Note: The lease started on 1 September 7412 for a 3-year term, renewable by tacit agreement, meaning in 7419 it has been renewed and remains in force, and Article 6.1 allows the tenant to end the agreement at any time.
+
+2. REDUCED NOTICE PERIOD
+Possible: yes
+Reason(s):
+- The home is located in Light City (Ursa Minor Beta), which is listed in the Appendix as a high-demand rental area (note: eligibility depends on the rented home's location, not the destination Magrathea).
+- The tenant is being relocated by their employer (Lumio).
+(Note: Both reasons independently qualify you for a 1-month reduced notice period, provided you state at least one reason in your notice letter and attach supporting proof when sending it.)
+Article(s) of the Housing Code: Article L-213 (specifically 1° and 2°), read together with Article L-212 and the Appendix.
+
+3. EARLIEST DEPARTURE
+Letter sent: today
+Estimated receipt by the landlord: in 0 to 3 days (0 days if delivered by hand against a signed receipt or served by bailiff today; typically 1 to 3 days if sent by recorded delivery with acknowledgement of receipt).
+Earliest possible departure: in 1 month from the day the landlord receives the notice letter (i.e., 1 month from today if hand-delivered/served today, or 1 month + delivery time if mailed).
+Compatible with the move in 5 weeks: yes
+Explanation: Under Article L-214, the 1-month notice period starts on the day Vogsphere Lettings receives the notice letter. Since 1 month is approximately 4 to 4.5 weeks (30–31 days) and your relocation is in 5 weeks (35 days), your notice period will expire before or right around your move date—especially if you hand-deliver the notice against a signed receipt today (leaving ~4–5 days to spare) or send recorded delivery immediately. Even if you vacate earlier, under Article L-215 you owe rent and charges until the end of the 1-month notice period unless a new tenant moves in earlier with the landlord's agreement.
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|---|---|---|
+| Article 4.1 (Method of payment) | Requires the tenant to pay rent exclusively by direct debit from their bank account. | Article L-220 (a) |
+| Article 4.2 (Late payment) | Imposes an automatic penalty of 10% of the rent per week of delay. | Article L-220 (b) |
+| Article 7.3 (Insurance) | Requires the tenant to insure the home exclusively with Vogon Insurance (the landlord's exclusive partner). | Article L-220 (d) |
+| Article 7.5 (Pets) | Strictly forbids keeping any pet whatsoever in the home. | Article L-220 (c) |
